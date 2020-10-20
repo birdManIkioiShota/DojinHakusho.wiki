@@ -1,4 +1,4 @@
-# How to Use
+# DojinHakusho wiki
 このページはDojinHakushoについての解説を行う目的で設置されています．
 
 ツールのインストール方法や基本的な使い方が知りたい人は以下へ
